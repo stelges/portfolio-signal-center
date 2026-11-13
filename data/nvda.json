@@ -5,9 +5,9 @@
   "icon": "⬡",
   "color": "#76b900",
   "signal": "BUY",
-  "price_usd": 186.64,
+  "price_usd": 162.85,
   "price_52w_high_usd": 243.37,
-  "price_52w_low_usd": 164.27,
+  "price_52w_low_usd": 148.8,
   "pe_ratio": null,
   "revenue_growth_yoy_pct": null,
   "next_earnings": "Mai 2026",
@@ -28,34 +28,33 @@
   "ai_analysis": {
     "signal": "BUY",
     "confidence": "hoch",
-    "macro_regime": "Risk-on + Liquiditätszyklus mit Wachstums-Fokus; Zinsdruck bremst, aber KI-Capex-Superzyklus überlagert makro-Headwinds. Fear & Greed 28/100 signalisiert Angst-Einstiegslevel für Quality-Assets.",
+    "macro_regime": "Risk-off + Zinsdruck auf Wachstum, aber strukturelle KI-Capex-Superzyklus überschreibt Makro-Headwinds. Fear & Greed 20/100 = Sentiment-Gegensatz zu Fundamentals.",
     "active_indicators": [
-      "KI-Capex-Zyklus >$300B 2026 (NVIDIA >80% Supplier – fundamentale Träger, nicht zyklisch angreifbar)",
-      "CUDA-Monopol + Blackwell-Ramp Mai 2026 (nächster Katalysator; noch keine Preisreaktion eingepreist)",
-      "Bewertung: aktuell ~55–60x Forward-KGV (unter historischem Peak von 70x+; akzeptabel für 30%+ YoY-Wachstum)",
-      "Technische Zone: 23% unter 52W-High, 13% über 52W-Low (Balance, kein Crash-Signal)"
+      "KI-Capex-Zyklus 2026 ($300B+) – in diesem Regime ist absolutes Capex-Volumen aussagekräftiger als Bewertungsmultiples",
+      "CUDA-Monopol + Marktposition – konkurrenzlose Moat hält auch in rezessiven Phasen. AMD/Intel-Threat bleibt langfristig, kurzfristig nicht relevant",
+      "Sentiment-Divergenz (F&G 20/100 vs. fundamentale Stärke) – übliche Frühindikatoren-Konstellation vor Rerating"
     ],
-    "summary": "NVIDIA notiert am unteren Ende der 52W-Range mit depressivem Sentiment (Fear & Greed 28), während der KI-Capex-Superzyklus ($300B+) ungebrochen läuft und Blackwell-Ramp unmittelbar bevorsteht. Bei 7-Jahres-Horizon und monatlichem DCA ist dies eine asymmetrisch positive Einstiegszone; China-Risiken sind eingepreist (-23% von ATH), Bewertung bleibt rational.",
+    "summary": "Nvidia notiert 33% unter ATH bei gleichzeitig expandierendem KI-Capex-Zyklus und Fear & Greed im Extrembereich. Das ist klassisch unterbewertete Akkumulationsphase für 7-Jahres-DCA-Strategie. Nächste Earnings (Mai 2026) sollte Blackwell-Ramp bestätigen.",
     "price_targets": {
-      "buy_zone": 180,
-      "buy_aggressiv": 165,
-      "take_profit_1_price": 220,
-      "take_profit_1_action": "15% der Position reduzieren (Risikomanagement nach +18% Gain)",
-      "take_profit_2_price": 260,
-      "take_profit_2_action": "Weitere 25% reduzieren (Break ATH, Bewertung zieht an; 70x+ KGV-Zone meiden)",
-      "concern_below": 155
+      "buy_zone": 155,
+      "buy_aggressiv": 145,
+      "take_profit_1_price": 195,
+      "take_profit_1_action": "20% reduzieren / Rebalancing-Signal prüfen",
+      "take_profit_2_price": 230,
+      "take_profit_2_action": "Weitere 30% reduzieren, wenn KGV >70x und Sentiment euphorisch",
+      "concern_below": 135
     },
-    "bull_case": "KI-Capex bleibt exponentiell (Microsoft, Google, Amazon, Meta all-in); CUDA-Moat ist faktisch nicht zu brechen. Blackwell ramps Mai 2026 mit erwarteter Guidance-Erhöhung – Markt hat Kursziel-Luft bis 240–280.",
-    "bear_case": "China-Exportbeschränkungen könnten verschärft werden (Marktanteil bereits auf 34% gesunken); AMD/Intel könnten schneller aufholen als erwartet. Wenn US-Rezession 2026 kommt, Wachstumsbewertungen unter Druck.",
-    "signal_changer": "Kurs unter $155 (Break 52W-Low) = Rezessions-Angst signalisiert Neubewerung; Blackwell-Guidance unter Erwartung im Mai = Superzyklus-Narrative in Frage gestellt; US-China-Konflikt eskaliert mit vollständigem Exportverbot.",
+    "bull_case": "KI-Capex-Zyklus ist strukturell, nicht zyklisch – $300B+ 2026-Commitment von Big Tech. CUDA bleibt 2026–2030 faktisches Monopol; AMD-Konkurrenz ist Real aber nicht Earnings-Material vor 2027.",
+    "bear_case": "Zinsen bei 5%+ drücken langfristige Bewertungen; Export-Beschränkungen könnten China-Umsatz (20–25%) unbezifferbar reduzieren. Realistische Rezession 2026–2027 könnte Capex-Pläne verschieben.",
+    "signal_changer": "SELL-Signal bei: (1) Earnings-Miss + Capex-Guidance-Cut von Big Tech, (2) Zinsen >5.5% OHNE parallel KI-Capex-Beschleunigung, (3) AMD/Intel produktreife Konkurrenz-Ankündigung mit erwarteter 2026er-Marktanteilnahme >15%, (4) KGV >75x bei >20% YoY-Wachstumsverlangsamung.",
     "news_headlines": [
-      "Super Micro Climbs 4% Ahead of Earnings as AI Server Stocks Bounce; Hewlett Packard Enterprise Rallies 6%, Dell Gains 5% - 24/7 Wall St.",
+      "Nvidia Export Curbs Could Shift AI Demand Toward These Data Center Stocks - Yahoo Finance",
+      "Export Controls Were Supposed to Keep AI Chips Out of China. The Rental Loophole Shows Why They Haven't - 24/7 Wall St.",
+      "Nvidia Vs. AMD: No, Neither is Getting Choked Out By Congress Come January - 24/7 Wall St.",
       "Here’s How Much Nvidia Stock Is Expected to Move After Earnings - Investopedia",
-      "Nvidia results are AI market's biggest test amid competitive worries - Reuters",
-      "NVIDIA Earnings Preview - Data Center, Rubin & Export Policy Outlook - tastylive",
-      "U.S. Export Restrictions Drive Nvidia China AI Chip Market Share Down to 34% - TIKR.com"
+      "Nvidia results are AI market's biggest test amid competitive worries - Reuters"
     ],
-    "updated": "2026-11-06"
+    "updated": "2026-11-13"
   },
   "quarterly_review": {
     "last_quarter": "Q4 FY2026",
@@ -65,5 +64,5 @@
     "guidance_note": null
   },
   "strategy_note": "Stabilitätsanker. KI-Infrastruktur ist unvermeidlich – NVDA ist der einzige Profiteur ohne echte Konkurrenz.",
-  "dist_from_52w_high_pct": -23.3
+  "dist_from_52w_high_pct": -33.1
 }

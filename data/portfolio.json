@@ -1,33 +1,33 @@
 {
-  "last_updated": "2026-11-06T22:31:00.802468Z",
+  "last_updated": "2026-11-13T23:00:55.621657Z",
   "updated_by": "update_intelligence.py v3 (GitHub Actions)",
   "global_signal": "BUY",
   "global_summary": "Akkumulieren – günstige Phase aktiv",
-  "fear_greed": 28,
-  "btc_price_usd": 75964,
-  "btc_ath_dist_pct": -30.3,
-  "btc_30d_change_pct": -11.42,
-  "next_update": "2026-11-13T18:00:00Z",
+  "fear_greed": 20,
+  "btc_price_usd": 68262,
+  "btc_ath_dist_pct": -37.4,
+  "btc_30d_change_pct": -16.52,
+  "next_update": "2026-11-20T18:00:00Z",
   "ai_weekly_briefing": {
-    "title": "Breites Kaufsignal bei stabiler Makro",
-    "status": "Portfolio zeigt Kaufgelegenheit über alle Positionen hinweg bei gleichzeitig stabiler makroökonomischer Lage.",
-    "insight": "Vier von fünf Kermpositionen senden Kaufsignale: BTC unterbewertet (Fear & Greed 28), Metaplanet mit 20% Discount (mNAV 0.8x), NVDA und SOL in technischer Unterstützung. Der starke Dollar (DXY 102.28) und hohe Anleiherenditen (10Y 4.86%) deuten auf Marktstress hin – klassische DCA-Einstiegssignale.",
-    "action": "Monatliches DCA wie geplant ausführen; Cash-Reserve für nächste Schwächephase halten, kein Ad-hoc-Trading."
+    "title": "Breite Kaufsignale bei stabiler Makro",
+    "status": "Portfolio zeigt Kaufbereitschaft across the board bei solidem makroökonomischen Umfeld.",
+    "insight": "BTC unter Fear & Greed 25er-Marke und Metaplanet mit 17% Discount auf NAV bieten attraktive DCA-Einstiegspunkte. Der starke Dollar (103.41) und stabile 10Y-Rendite (5.15%) unterstützen die Positionierungsstrategie.",
+    "action": "DCA wie geplant durchführen; Cash-Reserve anteilig in BTC, Metaplanet und SOL deployen, kein Deviate vom 7-Jahres-Plan."
   },
   "market_regime": "fearful",
-  "btc_dominance_pct": 59.2,
+  "btc_dominance_pct": 59.0,
   "macro": {
-    "sp500": 7376.86,
-    "dxy": 102.28,
-    "gold": 4079.5,
-    "us10y": 4.86,
-    "usdjpy": 158.43
+    "sp500": 7561.67,
+    "dxy": 103.41,
+    "gold": 3887.6,
+    "us10y": 5.15,
+    "usdjpy": 159.69
   },
   "next_halving": {
-    "next_halving_estimated_utc": "2028-04-11T17:01:07Z",
+    "next_halving_estimated_utc": "2028-04-12T18:51:02Z",
     "next_halving_block": 1050000,
-    "blocks_remaining": 75135,
-    "current_block_height": 974865,
+    "blocks_remaining": 74279,
+    "current_block_height": 975721,
     "halving_source": "blockchain_calculated"
   }
 }

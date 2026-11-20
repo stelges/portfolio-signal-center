@@ -9,8 +9,8 @@
   "btc_holdings": 40177,
   "debt_usd_millions": 280,
   "shares_millions": 1459,
-  "mnav": 0.8317,
-  "btc_nav_usd_billions": 2.74,
+  "mnav": 0.8069,
+  "btc_nav_usd_billions": 2.37,
   "zones": {
     "buy": {
       "label": "mNAV < 1.1x",
@@ -28,35 +28,30 @@
   "ai_analysis": {
     "signal": "BUY",
     "confidence": "hoch",
-    "macro_regime": "Risk-off + Bitcoin-Akkumulation | Zinszyklus-Wendepunkt + Liquiditätserwartung | Fear-Phase mit strukturellem BTC-Vorteil",
+    "macro_regime": "Risk-off + Kapitulation (Fear & Greed 12/100); BTC nach 46% Drawdown, aber strukturell bullisch vor Halving-Zyklus; Yen-Schwäche (USD/JPY 158.51) begünstigt USD-Aktiva-Holder wie Metaplanet.",
     "active_indicators": [
-      "mNAV 0.8317x – KRITISCH: Unter 0.9x Schwelle = Bitcoin mit extremem Rabatt, historisch aggressives Kauf-Signal",
-      "BTC-Dominanz 59% + Fear&Greed 20 = Kapitulation + Risk-off → Treiber für Kleinkappe Outperformance in Recovery-Phase",
-      "USD/JPY 159.69 + Schwacher Yen = Struktureller Vorteil für Metaplanet: USD-Schuldenabbau + BTC-Akkumulation werden JPY-Investoren günstiger"
+      "mNAV 0.8069x – historisch rare Kaufzone (< 0.9x), signalisiert massiven Rabatt auf BTC-NAV; in 7-Jahres-DCA-Kontext höchste Allokationsgewichtung rechtfertigt",
+      "BTC Fear & Greed Index 12/100 – extreme Furcht = langfristige Akkumulationsphase; statistisch höchste Renditen nach solchen Readings",
+      "USD/JPY 158.51 – schwacher Yen erhöht Hebelwirkung von MTPLF's USD-BTC-Positionen; bei JPY-Erholung zusätzlicher Rückenwind"
     ],
-    "summary": "Metaplanet notiert mit 17% Rabatt auf BTC-NAV (mNAV 0.8317x) – eines der seltensten Kauf-Signale für Treasury-Companies. Die Kombination aus Fear-Market (20/100), strukturellem Yen-Schwäche und der neuen US-Treasury-Vehicle-Strategie (BitBonds, $135M-Deal) schafft einen Multi-Katalyst für Hebel-Expansion. Bei 7-Jahres-DCA: Ideale Akkumulationszone.",
+    "summary": "Metaplanet notiert mit 0.8069x mNAV – eine der seltensten Kaufgelegenheiten im Treasury-Komplex. BTC ist 46% vom ATH, Sentiment ist kapitulativ, aber der Halving-Zyklus deutet auf bevorstehenden Reflationstrend hin. Für monatliches DCA ist dies eine aggressive Akkumulationsphase mit potenzieller 15–25x Gesamtrückgabe über 7 Jahre.",
     "price_targets": {
       "buy_zone_mnav": 0.95,
-      "buy_aggressiv_mnav": 0.85,
-      "take_profit_1_mnav": 1.25,
-      "take_profit_1_action": "15% verkaufen (= +50% mNAV-Rebound)",
-      "take_profit_2_mnav": 1.65,
-      "take_profit_2_action": "35% verkaufen (= +100% mNAV-Expansion, typisch in Bull-Phase nach Halving)",
-      "concern_mnav": 2.2
+      "buy_aggressiv_mnav": 0.75,
+      "take_profit_1_mnav": 1.3,
+      "take_profit_1_action": "15% verkaufen (Risikoabbau)",
+      "take_profit_2_mnav": 1.8,
+      "take_profit_2_action": "30% verkaufen (Gewinnmitnahme Kern-Position)",
+      "concern_mnav": 2.5
     },
-    "bull_case": "mNAV <0.9x ist extrem selten und historisch vor BTC-Rallyes zu sehen; Metaplanet's US-Treasury-Expansion + Yen-Schwäche katalysieren 2–3x mNAV-Expansion bei BTC ≥ $100k. 7-Jahres-DCA profitiert maximal von dieser Kapitulations-Akkumulation.",
-    "bear_case": "Yahoo-Headline \"29% Overvalued\" deutet auf Sentiment-Überschuss hin; Wenn BTC unter $50k fällt oder Yen unerwartet stark wird, kann mNAV auf 0.65–0.70x korrigieren. Gehebeltes Produkt = höhere Volatilität in Risk-off-Phasen.",
-    "signal_changer": "mNAV über 1.3x + BTC < $55k = Hold/Sell-Überprüfung. BTC ≥ $100k + mNAV < 1.5x = Aggressivere Position aufbauen. Yen-Stärkung (USD/JPY < 145) oder Schuldenabbau-Verzögerung = Signal abschwächen.",
-    "news_headlines": [
-      "Why Metaplanet (TSE:3350) Is Up 13.1% After Launching a U.S. Bitcoin Treasury Vehicle - Yahoo Finance",
-      "Japan's Metaplanet launching U.S. bitcoin treasury company through $135 million nanocap deal - CoinDesk",
-      "Metaplanet (TSE:3350) Could Be 29% Overvalued On U.S. Bitcoin Treasury Plan - Yahoo Finance",
-      "Bitcoin treasury company Metaplanet unveils BitBonds with $1.3 million private debt sale - CoinDesk"
-    ],
-    "updated": "2026-11-13"
+    "bull_case": "mNAV unter 0.81x ist historisch eine 1-2x pro Zyklus auftretende Kaufgelegenheit; bei BTC-Recovery auf $80k–$100k expandiert mNAV zu 1.2–1.5x, während BTC selbst +35–70% bringt = potenziell 2.5–4x für MTPLF in 18–24 Monaten.",
+    "bear_case": "Wenn BTC unter $45k fällt und Fear & Greed unter 5 bleibt, könnte mNAV kurzzeitig zu 0.65–0.70x komprimieren; Schuldendruck (280M USD) bei prolongiertem Bear-Market ist Stress-Faktor.",
+    "signal_changer": "BTC fällt unter $40k UND bleibt dort 3+ Monate → Signal zu HOLD. Umgekehrt: BTC übersteigt $75k oder mNAV expandiert auf >1.2x → Signal zu HOLD/Teilverkauf (TP1 Trigger).",
+    "news_headlines": [],
+    "updated": "2026-11-20"
   },
   "strategy_note": "BTC-Hebel. Bei mNAV < 1x kaufst du Bitcoin mit Rabatt. Einzigartig in Asien.",
-  "stock_price_usd": 1.3714,
-  "stock_price_jpy": 219.0,
-  "usdjpy": 159.69
+  "stock_price_usd": 1.1166,
+  "stock_price_jpy": 177.0,
+  "usdjpy": 158.51
 }

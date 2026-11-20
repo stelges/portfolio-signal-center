@@ -1,33 +1,33 @@
 {
-  "last_updated": "2026-11-13T23:00:55.621657Z",
+  "last_updated": "2026-11-20T23:28:43.810454Z",
   "updated_by": "update_intelligence.py v3 (GitHub Actions)",
   "global_signal": "BUY",
   "global_summary": "Akkumulieren – günstige Phase aktiv",
-  "fear_greed": 20,
-  "btc_price_usd": 68262,
-  "btc_ath_dist_pct": -37.4,
-  "btc_30d_change_pct": -16.52,
-  "next_update": "2026-11-20T18:00:00Z",
+  "fear_greed": 12,
+  "btc_price_usd": 58887,
+  "btc_ath_dist_pct": -46.0,
+  "btc_30d_change_pct": -28.08,
+  "next_update": "2026-11-27T18:00:00Z",
   "ai_weekly_briefing": {
-    "title": "Breite Kaufsignale bei stabiler Makro",
-    "status": "Portfolio zeigt Kaufbereitschaft across the board bei solidem makroökonomischen Umfeld.",
-    "insight": "BTC unter Fear & Greed 25er-Marke und Metaplanet mit 17% Discount auf NAV bieten attraktive DCA-Einstiegspunkte. Der starke Dollar (103.41) und stabile 10Y-Rendite (5.15%) unterstützen die Positionierungsstrategie.",
-    "action": "DCA wie geplant durchführen; Cash-Reserve anteilig in BTC, Metaplanet und SOL deployen, kein Deviate vom 7-Jahres-Plan."
+    "title": "Breites Kaufsignal bei stabilen Makros",
+    "status": "Portfolio zeigt grüne Signale über alle Positionen hinweg bei unveränderter Allokation.",
+    "insight": "BTC unter 59k und alle Kern-Assets im Kaufbereich - seltene Konstellation. DXY über 103 und 10Y-Rendite bei 4,91% sprechen für geduldiges, planmäßiges DCA ohne Eile.",
+    "action": "Diese Woche regulär DCA durchführen; Cash-Reserve für weitere Opportunitäten halten."
   },
   "market_regime": "fearful",
-  "btc_dominance_pct": 59.0,
+  "btc_dominance_pct": 57.8,
   "macro": {
-    "sp500": 7561.67,
-    "dxy": 103.41,
-    "gold": 3887.6,
-    "us10y": 5.15,
-    "usdjpy": 159.69
+    "sp500": 6910.39,
+    "dxy": 103.81,
+    "gold": 3539.0,
+    "us10y": 4.91,
+    "usdjpy": 158.51
   },
   "next_halving": {
-    "next_halving_estimated_utc": "2028-04-12T18:51:02Z",
+    "next_halving_estimated_utc": "2028-04-12T08:08:50Z",
     "next_halving_block": 1050000,
-    "blocks_remaining": 74279,
-    "current_block_height": 975721,
+    "blocks_remaining": 73204,
+    "current_block_height": 976796,
     "halving_source": "blockchain_calculated"
   }
 }

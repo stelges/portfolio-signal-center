@@ -5,10 +5,10 @@
   "icon": "₿",
   "color": "#f7931a",
   "signal": "BUY",
-  "price_usd": 68262,
+  "price_usd": 58887,
   "ath_usd": 109000,
-  "ath_dist_pct": -37.4,
-  "change_30d_pct": -16.52,
+  "ath_dist_pct": -46.0,
+  "change_30d_pct": -28.08,
   "next_halving": "April 2028",
   "zones": {
     "buy": {
@@ -27,37 +27,31 @@
   "ai_analysis": {
     "signal": "BUY",
     "confidence": "mittel",
-    "macro_regime": "Risk-off + hohe Realzinsen + Flucht in sichere Häfen (Gold steigt, BTC unter MA200, Extremangst dominiert)",
+    "macro_regime": "Risk-off + erhöhte Realzinsen + Deleveraging-Druck, Crypto-spezifisch: Pre-Halving-Akkumulation",
     "active_indicators": [
-      "Fear & Greed Index bei 20 (Extremangst) – historisch stärkster konträrer Akkumulationsindikator in Pre-Halving-Phasen, vergleichbar mit Aug 2023 und Nov 2022",
-      "10Y US-Rendite bei 5.15% – Hauptdruckfaktor auf Risk-Assets, determiniert Kapitalkosten und Diskontrate; Wendepunkt hier wäre stärkster Katalysator",
-      "BTC unter MA200 ($73k) bei gleichzeitig steigender BTC-Dominanz (59%) – signalisiert strukturellen Bärenmarkt im Altcoin-Bereich, aber BTC-Akkumulationsphase typisch für 18 Monate vor Halving"
+      "Fear & Greed Index (12/100 – Extremangst): Historisch stärkster Kontraindikator im Pre-Halving-Fenster, Akkumulationsphasen bei <15 haben langfristig positive Renditen geliefert",
+      "BTC unter 200-Tage MA ($72,540): Bearishes Struktursignal kurzfristig, aber im Pre-Halving-Kontext (>18 Monate vor nächstem Halving) historisch vereinbar mit finaler Ausschüttelungsphase vor der Akkumulationszone",
+      "10Y-Rendite 4.91% + DXY 103.81: Hohes Kapitalkosten-Regime belastet Risk-Assets systemisch – bestimmt das Timing und die Tiefe der Korrektur, nicht den Zyklus-Ausgang"
     ],
-    "summary": "BTC befindet sich in einer klassischen Pre-Halving-Korrekturphase (~74k Blöcke vor Halving April 2028) kombiniert mit makrogetriebenen Verkaufsdruck durch hohe US-Realzinsen und geopolitische Unsicherheit. Der Markt zeigt Extremangst (20/100), was historisch – insbesondere in Halving-Zyklen – eine der besten Akkumulationsgelegenheiten dargestellt hat. Das Risiko liegt im makroökonomischen Umfeld: Bleiben Zinsen über 5%, kann BTC bis in den $55k–$60k-Bereich abgleiten, bevor der Zyklus dreht.",
+    "summary": "BTC befindet sich in einer klassischen Pre-Halving-Ausschüttelungsphase: -46% vom ATH, Extremangst, unter dem 200er-MA – diese Kombination ist schmerzhaft, aber historisch eine der stärksten Akkumulationszonen im 4-Jahres-Zyklus. Das Makro-Umfeld (hohe Realzinsen, Risk-off) verlängert die Kompressionsphase, doch das Halving April 2028 definiert den strukturellen Rückenwind. Bei einem 7-Jahres-Horizont ist die aktuelle Zone ein strategisches Einstiegsfenster, keine Verkaufszone.",
     "price_targets": {
-      "buy_zone": 68000,
-      "buy_aggressiv": 58000,
+      "buy_zone": 58000,
+      "buy_aggressiv": 45000,
       "take_profit_1_price": 95000,
-      "take_profit_1_action": "25% der Position verkaufen",
+      "take_profit_1_action": "15% der Position sichern",
       "take_profit_2_price": 130000,
-      "take_profit_2_action": "40% der Position verkaufen",
-      "concern_below": 52000
+      "take_profit_2_action": "35% der Position sichern",
+      "concern_below": 38000
     },
-    "bull_case": "Fed signalisiert Zinssenkungen im H1 2027, Liquidität kehrt zurück und BTC startet klassische Post-Halving-Rally mit Ziel $130k–$160k bis Ende 2028. Institutionelle Nachfrage über ETFs absorbiert Angebot trotz kurzfristiger Schwäche.",
-    "bear_case": "10Y-Renditen bleiben über 5%, Rezession in den USA materialisiert sich 2027 und BTC fällt unter den MA200 dauerhaft in Richtung $45k–$50k, was den Halving-Zyklus strukturell verzögert.",
-    "signal_changer": "Signal kippt auf CASH wenn BTC nachhaltig unter $55k schließt (Bruch des Halving-Zyklus-Supports) ODER wenn 10Y-Renditen über 5.5% steigen ohne Fed-Pivot-Signal. Signal würde auf HOLD zurückfallen wenn Extremangst nachlässt (F&G > 35) ohne Preiserholung über MA200.",
-    "news_headlines": [
-      "Bitcoin Price Prediction Nov 2026: BTC Hits Lowest Since August - CoinDCX",
-      "Bitcoin Price Prediction 2026: Will BTC Finally Rally to 100k? - Bitcoin Foundation",
-      "Bitcoin (BTC) news: Macro risks mount as Ukraine adds to oil market uncertainty - CoinDesk",
-      "Crypto Lending Market Update: Strategy’s BTC Sale, DeFi Recovery & Tokenized RWAs | Q2 2026 - Galaxy",
-      "Bitcoin Heads Higher on Macro Moves: Where Does BTC Go Next? - Decrypt"
-    ],
-    "updated": "2026-11-13"
+    "bull_case": "Zinswende der Fed 2026/27 kombiniert mit Halving-Angebotsschock 2028 schafft klassischen Liquiditätszyklus – historische Post-Halving-ATHs lagen 3–5× über Pre-Halving-Tiefs. Extremangst bei $58k wäre dann als perfekter DCA-Einstieg identifiziert.",
+    "bear_case": "Prolongiertes High-Rate-Regime (10Y >5.5%) oder systemisches Deleveraging-Event (Rezession + Kreditkrise) könnte BTC weiter in die $38k–45k-Zone drücken und die Erholungsphase um 12–18 Monate verzögern.",
+    "signal_changer": "CASH-Signal bei nachhaltigem Bruch unter $45k mit steigendem DXY >108 UND weiter steigenden Renditen – das würde makrostrukturellen Kapitulationsdruck signalisieren. Upgrade zu BUY aggressiv bei Rückeroberung des 200-Tage MA ($72k) mit Volumen oder bei Fed-Pivot-Signal.",
+    "news_headlines": [],
+    "updated": "2026-11-20"
   },
   "strategy_note": "Basis-Position. In jedem 4-Jahres-Zeitraum positiv. Fundament des Portfolios.",
-  "ma200": 73043.0,
-  "ma50": 80559.0,
+  "ma200": 72540.0,
+  "ma50": 77649.0,
   "above_200ma": false,
   "funding_rate": null,
   "long_short_ratio": null

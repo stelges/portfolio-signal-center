@@ -4,10 +4,10 @@
   "allocation_pct": 14,
   "icon": "◎",
   "color": "#9945ff",
-  "signal": "BUY",
-  "price_usd": 69.12,
+  "signal": "HOLD",
+  "price_usd": 71.71,
   "ath_usd": 294,
-  "ath_dist_pct": -76.5,
+  "ath_dist_pct": -75.6,
   "network_revenue_annual_usd_billions": 2.85,
   "etf_status": "In Prüfung",
   "firedancer_status": "Coming 2026",
@@ -26,30 +26,35 @@
     }
   },
   "ai_analysis": {
-    "signal": "BUY",
+    "signal": "HOLD",
     "confidence": "mittel",
-    "macro_regime": "Risk-on mit Liquiditätszyklus + BTC-Lead; Altcoin-Underperformance (BTC-Dominanz 57.8%) schafft Catch-up-Potenzial",
+    "macro_regime": "Risk-off + Altcoin-Underperformance bei hoher BTC-Dominanz (57,8%). Liquiditätszyklus beginnt, aber Altcoin-Rotation steht noch aus.",
     "active_indicators": [
-      "BTC-Signal (KI: BUY) – SOL folgt mit Hebel, historisch 2-3x Outperformance in BTC-Bull-Phasen",
-      "BTC-Dominanz >57% – Zu hoch, mittelfristig Rotation in Altcoins wahrscheinlich, SOL als L1-Flagship profitiert",
-      "Network Revenue $2.85B/Jahr – Echte Adoption, nicht Narrativ; differenziert SOL von Konkurrenten in Downcycles"
+      "BTC-Dominanz 57,8% (zu hoch) – Indikator #1: Altcoins outperformen erst, wenn BTC-Dom unter 55% fällt",
+      "Fear & Greed 10/100 (Extreme Fear) – Indikator #2: Historisch gutes Einstiegssignal für L1s mit echtem Revenue, aber noch zu früh",
+      "Firedancer 2026-Roadmap + echte $2,85B Network Revenue – Indikator #3: Fundamentaler Moat, aber Preis hat keinen Risiko-Aufschlag (75,6% unter ATH)"
     ],
-    "summary": "SOL bei -76.5% vom ATH bietet Risiko/Ertrag-Asymmetrie in BTC-Bull-Markt mit echtem Netzwerk-Fundament. Firedancer 2026 + ETF-Zulassung sind Katalysatoren. Fear & Greed (12/100) deutet auf Angst hin – typisches Buy-Setup für L1-Wachstumswerte.",
+    "summary": "Solana ist langfristig solid (Firedancer, echte Adoption, ETF-Approval-Potential), aber aktuell in einer Warteposition: BTC-Dominanz zu hoch, Altcoin-Rotation ausstehend. Bei deinem 7-Jahres-Plan ist HOLD die richtige Haltung – kaufen, wenn BTC-Dom unter 55% oder bei $55–65 Zone.",
     "price_targets": {
       "buy_zone": 65,
       "buy_aggressiv": 55,
-      "take_profit_1_price": 95,
-      "take_profit_1_action": "25% verkaufen (Erste Leg-Up bestätigt, Risk reduzieren)",
-      "take_profit_2_price": 135,
-      "take_profit_2_action": "50% verkaufen (Ziel: 100% ROI erreicht, Firedancer-Narrativ eingepreist)",
-      "concern_below": 48
+      "take_profit_1_price": 110,
+      "take_profit_1_action": "25% verkaufen bei Erreichen – Early Altcoin-Rotation-Signal",
+      "take_profit_2_price": 180,
+      "take_profit_2_action": "50% verkaufen – Firedancer-Narrativ startet zu rendern",
+      "concern_below": 50
     },
-    "bull_case": "BTC-Dominanz-Normalisierung + Firedancer 2026-Upgrade (1M TPS) + SOL-ETF-Genehmigung = perfekter Narrativ-Trifecta. Network-Revenue zeigt nicht-volatile Adoption, die Rezessionsfest ist.",
-    "bear_case": "BTC-Dominanz bleibt >60%, Makro-Zinsschock oder FED-Pivot verzögert sich. Firedancer-Delivery-Risiko oder konzentrierte Validatoren-Struktur triggert Kritik.",
-    "signal_changer": "BTC fällt unter $40k ODER BTC-Dominanz steigt über 62% (Altcoin-Blutung). Umgekehrt: ETF-Zulassung + BTC-Dominanz unter 55% → Signal zu AGGRESSIV BUY upgraden.",
-    "news_headlines": [],
-    "updated": "2026-11-20"
+    "bull_case": "Firedancer-Upgrade 2026 ist kein Hype, sondern reales Throughput-Upgrade (5K → 1M TPS) mit Proof-of-History Vorteil. $2,85B echte Network Revenue + ETF-Potential + BTC-Buyenheit = Altcoin-Rerating startet, wenn BTC-Dom fällt.",
+    "bear_case": "BTC-Dominanz bleibt hartnäckig über 55% (institutionelle Zentralisierung), Fear & Greed zeigt noch keine Reversal. Firedancer-Delivery-Risiken (Verzögerungen, Bugs) könnten Narrativ kippen.",
+    "signal_changer": "BTC-Dominanz bricht unter 54% → Signal zu BUY wechseln. BTC macht neues ATH über $100K → Altcoin-Rotation startet. Oder: Firedancer-Verzögerung in Headlines → Signal zu SELL.",
+    "news_headlines": [
+      "Solana Price Prediction 2026: Can Firedancer Lift SOL? - Memeburn",
+      "How Strong Will Solana Be in 2026? - Disruption Banking",
+      "Solana price prediction 2026-2030: beyond the ETF paradox - Crypto News",
+      "Bitcoin or Solana: Which Doubles First? - 24/7 Wall St."
+    ],
+    "updated": "2026-11-28"
   },
   "strategy_note": "L1 Wachstumswert mit echtem Revenue. 2.85B$/Jahr Netzwerk-Revenue – kein reines Narrativ.",
-  "eth_price_usd": 1616.69
+  "eth_price_usd": 1663.01
 }

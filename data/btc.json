@@ -5,10 +5,10 @@
   "icon": "₿",
   "color": "#f7931a",
   "signal": "BUY",
-  "price_usd": 58887,
+  "price_usd": 59927,
   "ath_usd": 109000,
-  "ath_dist_pct": -46.0,
-  "change_30d_pct": -28.08,
+  "ath_dist_pct": -45.0,
+  "change_30d_pct": -25.83,
   "next_halving": "April 2028",
   "zones": {
     "buy": {
@@ -27,31 +27,25 @@
   "ai_analysis": {
     "signal": "BUY",
     "confidence": "mittel",
-    "macro_regime": "Risk-off + erhöhte Realzinsen + Deleveraging-Druck, Crypto-spezifisch: Pre-Halving-Akkumulation",
+    "macro_regime": "Risk-off + starker Dollar + hohe Realzinsen, aber Extremangst-Sentiment signalisiert zyklische Akkumulationschance im Pre-Halving-Fenster",
+    "summary": "BTC befindet sich in einer klassischen Pre-Halving-Korrekturphase mit -45% vom ATH und extremem Angst-Sentiment, was historisch starke Akkumulationssignale generiert. Der dominante Gegenwind kommt vom makroökonomischen Umfeld – hohe Realzinsen, starker Dollar und Gold als Safe-Haven-Präferenz zeigen Risk-off-Verhalten. Institutionelle Akteure (BlackRock, Fidelity) nutzen die Schwäche strukturell, was Downside bei diesem Preisniveau begrenzt.",
     "active_indicators": [
-      "Fear & Greed Index (12/100 – Extremangst): Historisch stärkster Kontraindikator im Pre-Halving-Fenster, Akkumulationsphasen bei <15 haben langfristig positive Renditen geliefert",
-      "BTC unter 200-Tage MA ($72,540): Bearishes Struktursignal kurzfristig, aber im Pre-Halving-Kontext (>18 Monate vor nächstem Halving) historisch vereinbar mit finaler Ausschüttelungsphase vor der Akkumulationszone",
-      "10Y-Rendite 4.91% + DXY 103.81: Hohes Kapitalkosten-Regime belastet Risk-Assets systemisch – bestimmt das Timing und die Tiefe der Korrektur, nicht den Zyklus-Ausgang"
+      "Fear & Greed Index (10/100 – Extremangst): Historisch einer der stärksten konträren Kaufindikatoren für BTC; Werte unter 15 markierten in 3 von 4 Zyklen mittelfristige Tiefs mit >40% Upside in 6 Monaten",
+      "BTC unter 200-Tage-MA ($71.717): Bearishes Struktursignal, aber im Pre-Halving-Kontext (72k Blöcke bis Halving ~Apr 2028) historisch typische Akkumulationszone – Abweichung vom MA200 bietet attraktiven Einstiegspuffer",
+      "DXY bei 104 + 10Y-Rendite bei 4.94%: Makrogegenwind ist real und erklärt den Druck; entscheidend ist, ob Fed-Pivot-Erwartungen in H1 2027 eingepreist werden – historisch dreht BTC 3–6 Monate VOR dem DXY-Hochpunkt"
     ],
-    "summary": "BTC befindet sich in einer klassischen Pre-Halving-Ausschüttelungsphase: -46% vom ATH, Extremangst, unter dem 200er-MA – diese Kombination ist schmerzhaft, aber historisch eine der stärksten Akkumulationszonen im 4-Jahres-Zyklus. Das Makro-Umfeld (hohe Realzinsen, Risk-off) verlängert die Kompressionsphase, doch das Halving April 2028 definiert den strukturellen Rückenwind. Bei einem 7-Jahres-Horizont ist die aktuelle Zone ein strategisches Einstiegsfenster, keine Verkaufszone.",
-    "price_targets": {
-      "buy_zone": 58000,
-      "buy_aggressiv": 45000,
-      "take_profit_1_price": 95000,
-      "take_profit_1_action": "15% der Position sichern",
-      "take_profit_2_price": 130000,
-      "take_profit_2_action": "35% der Position sichern",
-      "concern_below": 38000
-    },
-    "bull_case": "Zinswende der Fed 2026/27 kombiniert mit Halving-Angebotsschock 2028 schafft klassischen Liquiditätszyklus – historische Post-Halving-ATHs lagen 3–5× über Pre-Halving-Tiefs. Extremangst bei $58k wäre dann als perfekter DCA-Einstieg identifiziert.",
-    "bear_case": "Prolongiertes High-Rate-Regime (10Y >5.5%) oder systemisches Deleveraging-Event (Rezession + Kreditkrise) könnte BTC weiter in die $38k–45k-Zone drücken und die Erholungsphase um 12–18 Monate verzögern.",
-    "signal_changer": "CASH-Signal bei nachhaltigem Bruch unter $45k mit steigendem DXY >108 UND weiter steigenden Renditen – das würde makrostrukturellen Kapitulationsdruck signalisieren. Upgrade zu BUY aggressiv bei Rückeroberung des 200-Tage MA ($72k) mit Volumen oder bei Fed-Pivot-Signal.",
-    "news_headlines": [],
-    "updated": "2026-11-20"
+    "news_headlines": [
+      "Why Now Is the Time to Add and Hold BTC - Galaxy",
+      "Fidelity Macro Chief Jurrien Timmer Says Bitcoin Bull Market Is Back, Targets $300K By 2029 - Yahoo Finance",
+      "BlackRock says macro case for BTC is strengthening after record 'up week' volume of 439 million shares in IBIT - CoinDesk",
+      "Bitcoin Forecast Today: Why BTC Is Struggling Below $64,000 - investingLive",
+      "'Altitude sickness can wait': Bitcoin's historic short squeeze, Bessent catalyst may signal bull-market reset, analysts say - The Block"
+    ],
+    "updated": "2026-11-28"
   },
   "strategy_note": "Basis-Position. In jedem 4-Jahres-Zeitraum positiv. Fundament des Portfolios.",
-  "ma200": 72540.0,
-  "ma50": 77649.0,
+  "ma200": 71717.0,
+  "ma50": 73816.0,
   "above_200ma": false,
   "funding_rate": null,
   "long_short_ratio": null

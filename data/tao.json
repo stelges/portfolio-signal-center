@@ -5,7 +5,7 @@
   "icon": "τ",
   "color": "#00d4ff",
   "signal": "HOLD",
-  "price_usd": 181.34,
+  "price_usd": 187.55,
   "circulating_supply": 10750000,
   "max_supply": 21000000,
   "market_cap_usd": null,
@@ -29,28 +29,33 @@
   "ai_analysis": {
     "signal": "HOLD",
     "confidence": "mittel",
-    "macro_regime": "Risk-off + hohe BTC-Dominanz + Frühe Post-Halving Konsolidierung. Liquidity Drain in BTC/ETH, Fear-Index depressiv (12/100 = Kapitulation-Signal, aber auch schwache Retail-Nachfrage).",
+    "macro_regime": "Risk-off + hohe BTC-Dominanz (57.8%) + Fear & Greed Extremwert (10/100). Dezentralisierte Altcoins unter Druck, aber KI-Narrativ bleibt katalytisch.",
     "active_indicators": [
-      "BTC-Dominanz 57.8% (High) – High-Beta-Altcoins wie TAO leiden; Kapital flieht zu Blue Chips",
-      "Fear & Greed 12/100 (Extreme Fear) – historisch Akkumulations-Phase für Quality-Assets, aber TAO ist noch zu illiquide für Kapitulation-Bounces",
-      "TAO-Halving Dezember 2025 abgeschlossen – Emission halbiert, aber neue Supply-Dynamics noch nicht vollständig im Preis eingepreist; nächste 6-12 Monate = kritische Bewährungsphase"
+      "BTC-Dominanz 57.8% (High = Kapitalabfluss aus High-Beta-Alts wie TAO, historisch negativ für Subnetz-Token)",
+      "Fear & Greed 10/100 (Extremangst = Kapitulation möglich, aber auch noch kein grünes Licht für aggressive Positionen)",
+      "Grayscale-Narrativ + Dezentrale-AI-Katalysten (zwar positiv, aber aktuell zu schwach gegen Makro-Headwinds)"
     ],
-    "summary": "TAO konsolidiert nach Halving-Event in einem ungünstigen Makro-Fenster: BTC-Dominanz hoch, Risk-off-Sentiment dominant, aber Fear-Index deutet auf bevorstehende Kapitulation hin. Der 7-Jahres-Horizont und Portfolio-Gewicht (8%) rechtfertigen HOLD statt Verkauf, aber aggressive Käufe sind noch verfrüht – abwarten bis BTC-Dominanz <55% oder Fear-Index <5.",
+    "summary": "TAO zeigt fundamentale Stärke (Halving abgeschlossen, Grayscale-Interesse, Subnetz-Wachstum), wird aber durch hohe BTC-Dominanz und Extremangst gebremst. HOLD bestehende Position; aggressive Käufe nur bei BTC-Signal STRONG BUY oder bei Bruch der $160-Unterstützung nach unten + Reversal-Bestätigung.",
     "price_targets": {
-      "buy_zone": 160,
+      "buy_zone": 165,
       "buy_aggressiv": 145,
       "take_profit_1_price": 280,
-      "take_profit_1_action": "30% realisieren (Halving-Narrativ + Grayscale-Approval Trigger)",
+      "take_profit_1_action": "30% Position reduzieren (1. Etappenziel Dezentrale-AI-Adoption Phase)",
       "take_profit_2_price": 450,
-      "take_profit_2_action": "50% realisieren (Subnet-Adoption + KI-Infrastruktur-Superzyklus)",
-      "concern_below": 135
+      "take_profit_2_action": "50% der Restposition verkaufen (2. Etappenziel = 2.4x-Upside bei institutionellem Interesse)",
+      "concern_below": 155
     },
-    "bull_case": "TAO adressiert dezentrales KI-Training – theoretisch größter Infrastruktur-Markt der 2020er. Halving abgeschlossen, Grayscale-ETF-Antrag eingereicht, 60+ aktive Subnets zeigen echte Nutzung – bei BTC-Erholung und Altseason könnte 3–5x bis 2027 realistisch sein.",
-    "bear_case": "Dezentrale KI bleibt Nische vs. zentralisierte Hyperscaler (OpenAI, Google); Konkurrenzbewusstsein durch Zentralisierung wächst nicht schnell genug. BTC-Dominanz hoch + Grayscale-Approval keine Garantie (noch ausstehend) = Risiko auf 100–120 $ bei Risk-off-Schock.",
-    "signal_changer": "BUY-Signal entsteht wenn: (1) BTC-Dominanz <54% + Altseason bestätigt sich, ODER (2) Fear-Index fällt auf <5 + TAO testet $145–160 Support mit Volumen, ODER (3) Grayscale-ETF genehmigt + konkrete Subnet-TVL >$500M nachgewiesen. SELL-Signal bei Break <$120 + BTC-Dominanz >60%.",
-    "news_headlines": [],
-    "updated": "2026-11-20"
+    "bull_case": "TAO adressiert Billiarden-Dollar-Markt (dezentrale KI-Infrastruktur); Grayscale-Antrag + Halving-Mechanik + 60+ Subnets schaffen strukturelle Knappheit. Bei Makro-Pivot zu Risk-on 20–50x bis 2030 realistisch.",
+    "bear_case": "BTC-Dominanz 57.8% saugt Liquidität aus Alts; Dezentrale KI noch Nische vs. Hyperscaler (OpenAI, Anthropic). Wenn Grayscale-Antrag abgelehnt oder Subnetz-Adoption stagniert, Rückgang auf $100 möglich.",
+    "signal_changer": "BTC-Dominanz unter 50% ODER Fear & Greed über 50 ODER Grayscale-Genehmigung angekündigt ODER Konkrete Subnet-Adoption (TVL/Umsatzmetriken) verdoppelt sich Q1 2027. Dann aggressiv zu $165–$145 aufbauen.",
+    "news_headlines": [
+      "Anthropic, Bittensor, and the Rise of Decentralized AI - Grayscale",
+      "Grayscale Named Its Decentralized AI Pick — and Anthropic’s the Reason - Yahoo Finance",
+      "Bittensor (TAO) Surges 10.9% on Decentralized AI Catalysts - CoinMarketCap",
+      "Grayscale: Anthropic Block Sparks Interest in Decentralized AI - Bitcoin Foundation"
+    ],
+    "updated": "2026-11-28"
   },
   "strategy_note": "Asymmetrische Wette. KI + Bitcoin-Mechanik (21M Supply, Halving). Kleinster MCap = größtes Upside.",
-  "market_cap_usd_billions": 1.95
+  "market_cap_usd_billions": 2.02
 }

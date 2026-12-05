@@ -5,10 +5,10 @@
   "icon": "₿",
   "color": "#f7931a",
   "signal": "BUY",
-  "price_usd": 59927,
+  "price_usd": 45258,
   "ath_usd": 109000,
-  "ath_dist_pct": -45.0,
-  "change_30d_pct": -25.83,
+  "ath_dist_pct": -58.5,
+  "change_30d_pct": -41.53,
   "next_halving": "April 2028",
   "zones": {
     "buy": {
@@ -27,25 +27,25 @@
   "ai_analysis": {
     "signal": "BUY",
     "confidence": "mittel",
-    "macro_regime": "Risk-off + starker Dollar + hohe Realzinsen, aber Extremangst-Sentiment signalisiert zyklische Akkumulationschance im Pre-Halving-Fenster",
-    "summary": "BTC befindet sich in einer klassischen Pre-Halving-Korrekturphase mit -45% vom ATH und extremem Angst-Sentiment, was historisch starke Akkumulationssignale generiert. Der dominante Gegenwind kommt vom makroökonomischen Umfeld – hohe Realzinsen, starker Dollar und Gold als Safe-Haven-Präferenz zeigen Risk-off-Verhalten. Institutionelle Akteure (BlackRock, Fidelity) nutzen die Schwäche strukturell, was Downside bei diesem Preisniveau begrenzt.",
+    "macro_regime": "Risk-off + starker Dollar + Zinsdruck – spätzyklische Korrektur mit Extremangst-Sentiment bei Pre-Halving-Akkumulationsphase",
+    "summary": "BTC befindet sich in einer scharfen Korrektur (-41.5% in 30 Tagen, -58.5% vom ATH) bei extremem Angst-Sentiment und strukturell bärischer Marktlage (unter beiden relevanten MAs). Das Makroumfeld – hohe Realzinsen, starker Dollar, Gold als Fluchtwert – belastet Risk-Assets systematisch. Dennoch: Die Kombination aus Pre-Halving-Phase (~16 Monate bis Halving), historisch extremem Angst-Level und einer Total-MC von noch $1.7T suggeriert eine klassische Akkumulationszone für DCA-Investoren mit 7-Jahres-Horizont.",
     "active_indicators": [
-      "Fear & Greed Index (10/100 – Extremangst): Historisch einer der stärksten konträren Kaufindikatoren für BTC; Werte unter 15 markierten in 3 von 4 Zyklen mittelfristige Tiefs mit >40% Upside in 6 Monaten",
-      "BTC unter 200-Tage-MA ($71.717): Bearishes Struktursignal, aber im Pre-Halving-Kontext (72k Blöcke bis Halving ~Apr 2028) historisch typische Akkumulationszone – Abweichung vom MA200 bietet attraktiven Einstiegspuffer",
-      "DXY bei 104 + 10Y-Rendite bei 4.94%: Makrogegenwind ist real und erklärt den Druck; entscheidend ist, ob Fed-Pivot-Erwartungen in H1 2027 eingepreist werden – historisch dreht BTC 3–6 Monate VOR dem DXY-Hochpunkt"
+      "Fear & Greed Index bei 9/100 (Extremangst) – historisch stärkster Kontraindikator für mittel- bis langfristige BTC-Einstiege, oft Bodenbildungszone in Pre-Halving-Zyklen",
+      "BTC unter 200-Tage-MA ($70.878) – bearishes Struktursignal, aber im Pre-Halving-Kontext (71k Blöcke bis Halving April 2028) historisch vereinbar mit Akkumulationsboden",
+      "10Y-Rendite bei 5.02% + DXY 104.94 – doppelter Gegenwind für Risk-Assets, begrenzt kurzfristiges Upside, bestimmt aber die Einstiegsqualität: je höher die Renditen jetzt, desto größer das Rebound-Potenzial bei Zinswende"
     ],
     "news_headlines": [
-      "Why Now Is the Time to Add and Hold BTC - Galaxy",
-      "Fidelity Macro Chief Jurrien Timmer Says Bitcoin Bull Market Is Back, Targets $300K By 2029 - Yahoo Finance",
-      "BlackRock says macro case for BTC is strengthening after record 'up week' volume of 439 million shares in IBIT - CoinDesk",
-      "Bitcoin Forecast Today: Why BTC Is Struggling Below $64,000 - investingLive",
-      "'Altitude sickness can wait': Bitcoin's historic short squeeze, Bessent catalyst may signal bull-market reset, analysts say - The Block"
+      "Bitcoin faces a race against time to prepare for quantum threat - CNBC",
+      "Current price of Bitcoin for December 4, 2026 - Fortune",
+      "Standard Chartered halves bitcoin price targets through 2030 on AI and quantum risks - The Block",
+      "1 Top Cryptocurrency to Buy Before January 2027 - The Motley Fool",
+      "How High Could Bitcoin Go in Its Next Bull Market According to ChatGPT? - Yahoo Finance"
     ],
-    "updated": "2026-11-28"
+    "updated": "2026-12-05"
   },
   "strategy_note": "Basis-Position. In jedem 4-Jahres-Zeitraum positiv. Fundament des Portfolios.",
-  "ma200": 71717.0,
-  "ma50": 73816.0,
+  "ma200": 70878.0,
+  "ma50": 69899.0,
   "above_200ma": false,
   "funding_rate": null,
   "long_short_ratio": null

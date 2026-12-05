@@ -1,33 +1,33 @@
 {
-  "last_updated": "2026-11-28T00:50:11.430747Z",
+  "last_updated": "2026-12-05T00:21:33.074674Z",
   "updated_by": "update_intelligence.py v3 (GitHub Actions)",
   "global_signal": "BUY",
   "global_summary": "Akkumulieren – günstige Phase aktiv",
-  "fear_greed": 10,
-  "btc_price_usd": 59927,
-  "btc_ath_dist_pct": -45.0,
-  "btc_30d_change_pct": -25.83,
-  "next_update": "2026-12-05T18:00:00Z",
+  "fear_greed": 9,
+  "btc_price_usd": 45258,
+  "btc_ath_dist_pct": -58.5,
+  "btc_30d_change_pct": -41.53,
+  "next_update": "2026-12-12T18:00:00Z",
   "ai_weekly_briefing": {
-    "title": "BTC & Metaplanet Kaufsignale, SOL/TAO halten",
-    "status": "Portfolio-Gewichtung stabil, vier von fünf Positionen zeigen Kaufsignale bei moderater Makrovolatilität.",
-    "insight": "BTC Fear & Greed bei 10/100 deutet auf Marktangst hin – klassische DCA-Gelegenheit. Metaplanet unter NAV (0.81x) bleibt attraktiv für langfristige Akkumulation.",
-    "action": "Monatliche DCA-Rate durchführen; BTC und Metaplanet bevorzugt gewichten; SOL/TAO-Positionen halten, keine spontanen Käufe."
+    "title": "Breite Kaufsignale bei stabiler Makro",
+    "status": "Portfolio zeigt Kaufsignale über alle Positionen, Makroumfeld bleibt stabil bei erhöhtem USD-Druck.",
+    "insight": "BTC Fear & Greed bei 9/100 signalisiert extreme Angst – historisch eine Akkumulationsphase. Metaplanet mit 0.85x NAV-Discount bleibt attraktiv für Bitcoin-Exposure. DXY über 104 bekräftigt defensive Haltung großer Marktteilnehmer.",
+    "action": "Monatliches DCA wie geplant durchführen; Cash-Reserve für weitere Schwäche bereithalten, Trading vermeiden."
   },
   "market_regime": "fearful",
-  "btc_dominance_pct": 57.8,
+  "btc_dominance_pct": 53.5,
   "macro": {
-    "sp500": 7297.49,
-    "dxy": 104.01,
-    "gold": 3668.5,
-    "us10y": 4.94,
-    "usdjpy": 159.51
+    "sp500": 7297.07,
+    "dxy": 104.94,
+    "gold": 3820.1,
+    "us10y": 5.02,
+    "usdjpy": 160.71
   },
   "next_halving": {
-    "next_halving_estimated_utc": "2028-04-11T21:40:18Z",
+    "next_halving_estimated_utc": "2028-04-12T09:51:39Z",
     "next_halving_block": 1050000,
-    "blocks_remaining": 72125,
-    "current_block_height": 977875,
+    "blocks_remaining": 71193,
+    "current_block_height": 978807,
     "halving_source": "blockchain_calculated"
   }
 }

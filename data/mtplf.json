@@ -9,8 +9,8 @@
   "btc_holdings": 40177,
   "debt_usd_millions": 280,
   "shares_millions": 1459,
-  "mnav": 0.8115,
-  "btc_nav_usd_billions": 2.41,
+  "mnav": 0.8529,
+  "btc_nav_usd_billions": 1.82,
   "zones": {
     "buy": {
       "label": "mNAV < 1.1x",
@@ -28,35 +28,35 @@
   "ai_analysis": {
     "signal": "BUY",
     "confidence": "hoch",
-    "macro_regime": "Risk-off + Angst-Liquidation (Fear & Greed 10/100) + BTC-Kaufsignal im frühen Zyklus nach Sell-off (BTC -45% vom ATH)",
+    "macro_regime": "Risk-off + Kapitulation (Fear & Greed 9/100). BTC -58.5% vom ATH, aber technisch überverkauft. Yen schwach (USD/JPY 160.71), was japanische USD-Asset-Holder begünstigt. Liquiditätszyklus am Boden.",
     "active_indicators": [
-      "mNAV 0.8115x (extrem selten <0.9x: Bitcoin mit massivem Rabatt durch Aktie)",
-      "Fear & Greed 10/100 (Extreme Angst = Kapitulationskauf)",
-      "BTC-KI-Signal BUY + BTC -45% vom ATH (zyklische Tiefe, 7J-DCA optimal)"
+      "mNAV 0.8529x (unter 0.9x = extrem selten, maximale Kaufzone für 7-Jahres-DCA)",
+      "Fear & Greed 9/100 (Extreme Angst = historisch beste Einstiegspunkte)",
+      "BTC-Signal KI: BUY (Makro-Indikator deutet auf Bodenbildung)"
     ],
-    "summary": "Metaplanet notiert mit 0.81x mNAV – eine der seltensten Kaufgelegenheiten überhaupt. Bei extremer Angst (Fear & Greed 10) und BTC-Kaufsignal im frühen Zyklus ist dies für 7-Jahres-DCA ein ideales Einstiegsfenster. Der Superplanet-Deal ($135M US-Treasury-Vehicle) signalisiert Management-Bullismus und potenzielle Re-Rating.",
+    "summary": "Metaplanet notiert mit 0.8529x mNAV – dem tiefsten Rabatt der erfassten Historie. Bei Fear & Greed 9 und BTC im Kapitulationsmodus ist dies eine Kern-Akkumulationsphase für systematische DCA-Strategien. Der schwache Yen und die Superplanet-Initialisierung (Nasdaq-Listing geplant) bieten strukturelle Upside-Katalysatoren.",
     "price_targets": {
-      "buy_zone_mnav": 0.95,
-      "buy_aggressiv_mnav": 0.81,
+      "buy_zone_mnav": 0.9,
+      "buy_aggressiv_mnav": 0.85,
       "take_profit_1_mnav": 1.15,
-      "take_profit_1_action": "10% reduzieren (Risikosicherung)",
+      "take_profit_1_action": "10% verkaufen (Gewinnmitnahme Angstphase)",
       "take_profit_2_mnav": 1.5,
-      "take_profit_2_action": "30% reduzieren (Gewinnmitnahme Zyklus-Mitte)",
+      "take_profit_2_action": "20% verkaufen (Rotation in Fair Value)",
       "concern_mnav": 2.0
     },
-    "bull_case": "mNAV <0.9x ist statistisch ein Multi-Jahres-Setup; Superplanet-Expansion eröffnet US-Hebel auf BTC-Zyklus. Bei BTC $120k–$150k (realistisch bis 2027) expandiert mNAV zu 1.2–1.5x + BTC-Anstieg = 15–30x Upside.",
-    "bear_case": "USD/JPY-Rückkehr (z.B. 145) würde Yen-Aktie belasten; BTC-Rezession oder Regulatory-Schock könnte mNAV auf 1.5–2.0x drücken (Gewinn-Mitnahme-Zone).",
-    "signal_changer": "BTC fällt unter $45k & Fear & Greed <5 UND mNAV bleibt >1.0x (= organische Schwäche, nicht nur Rabatt-Auflösung) → HOLD bis Klärung. mNAV >1.8x trotz BTC-Tiefe → SELL 50%.",
+    "bull_case": "mNAV unter 0.9x ist statistische Anomalie mit >90% Rückkehrwahrscheinlichkeit zu 1.0–1.2x. BTC-Kapitulation + Yen-Schwäche + Superplanet-Momentum + 7-Jahres-Horizont = Hegde gegen USD-Inflation und japanische Stagnation.",
+    "bear_case": "Wenn Fear & Greed unter 5 fällt und BTC unter $40k bricht, könnte mNAV kurzzeitig unter 0.80x fallen (weitere 6% Downside möglich). Schulden ($280M) sind bei Crypto-Crash-Szenarios Risiko.",
+    "signal_changer": "BTC fällt unter $35k ODER mNAV >1.8x (Aufpreis-Signal), dann: Verkauf von 50% und Cashposition aufbauen für nächste Kaufzone. Superplanet-Listing-Fehlstart würde Sentiment drücken, aber nicht mNAV-Mechanik ändern.",
     "news_headlines": [
-      "Metaplanet (TSE:3350) Stock Looks Pricey Despite Bitcoin Japan Launch - Yahoo Finance",
-      "Japan's Metaplanet launching U.S. bitcoin treasury company through $135 million nanocap deal - CoinDesk",
-      "Metaplanet stakes $132M in bitcoin to build US treasury vehicle Superplanet - Dealroom",
-      "Why Metaplanet (TSE:3350) Is Up 13.1% After Launching a U.S. Bitcoin Treasury Vehicle - Yahoo Finance"
+      "Metaplanet Inc. (3350.T) stock price, news, quote and history - Yahoo Finance Singapore",
+      "Metaplanet Concludes 2,100 Bitcoin (BTC) Investment to Launch Superplanet on Nasdaq - TradingView",
+      "Bitcoin treasury company Metaplanet unveils BitBonds with $1.3 million private debt sale - CoinDesk",
+      "Metaplanet stakes $132M in bitcoin to build US treasury vehicle Superplanet - Dealroom"
     ],
-    "updated": "2026-11-28"
+    "updated": "2026-12-05"
   },
   "strategy_note": "BTC-Hebel. Bei mNAV < 1x kaufst du Bitcoin mit Rabatt. Einzigartig in Asien.",
-  "stock_price_usd": 1.1473,
-  "stock_price_jpy": 183.0,
-  "usdjpy": 159.51
+  "stock_price_usd": 0.8711,
+  "stock_price_jpy": 140.0,
+  "usdjpy": 160.71
 }

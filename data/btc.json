@@ -5,10 +5,10 @@
   "icon": "₿",
   "color": "#f7931a",
   "signal": "BUY",
-  "price_usd": 45258,
+  "price_usd": 47527,
   "ath_usd": 109000,
-  "ath_dist_pct": -58.5,
-  "change_30d_pct": -41.53,
+  "ath_dist_pct": -56.4,
+  "change_30d_pct": -35.53,
   "next_halving": "April 2028",
   "zones": {
     "buy": {
@@ -27,25 +27,25 @@
   "ai_analysis": {
     "signal": "BUY",
     "confidence": "mittel",
-    "macro_regime": "Risk-off + starker Dollar + Zinsdruck – spätzyklische Korrektur mit Extremangst-Sentiment bei Pre-Halving-Akkumulationsphase",
-    "summary": "BTC befindet sich in einer scharfen Korrektur (-41.5% in 30 Tagen, -58.5% vom ATH) bei extremem Angst-Sentiment und strukturell bärischer Marktlage (unter beiden relevanten MAs). Das Makroumfeld – hohe Realzinsen, starker Dollar, Gold als Fluchtwert – belastet Risk-Assets systematisch. Dennoch: Die Kombination aus Pre-Halving-Phase (~16 Monate bis Halving), historisch extremem Angst-Level und einer Total-MC von noch $1.7T suggeriert eine klassische Akkumulationszone für DCA-Investoren mit 7-Jahres-Horizont.",
+    "macro_regime": "Risk-off + starker Dollar + Liquiditätsentzug: Erhöhte US-Renditen (4.88%) und DXY ~105 erzeugen systemischen Gegenwind für Risk-Assets. Bitcoin befindet sich in einer klassischen Pre-Halving-Akkumulationsphase unter dem 200-MA mit Extremangst-Sentiment.",
+    "summary": "Bitcoin befindet sich in einer seltenen Konstellation: Extremangst-Sentiment (7/100), 56% unter ATH, 33% unter dem langfristigen Trend und ~16 Monate vor dem nächsten Halving – ein Setup das historisch zu den attraktivsten Akkumulationsfenstern gehört. Dominiert wird die Lage jedoch von makroökonomischem Gegenwind (hohe Renditen, starker Dollar), der kurzfristig weiteren Druck erzeugen kann und einen aggressiven All-in-Einstieg nicht rechtfertigt. DCA mit erhöhter Sparrate ist das optimale Instrument um Timing-Risiko zu minimieren und gleichzeitig von der strukturellen Schwäche zu profitieren.",
     "active_indicators": [
-      "Fear & Greed Index bei 9/100 (Extremangst) – historisch stärkster Kontraindikator für mittel- bis langfristige BTC-Einstiege, oft Bodenbildungszone in Pre-Halving-Zyklen",
-      "BTC unter 200-Tage-MA ($70.878) – bearishes Struktursignal, aber im Pre-Halving-Kontext (71k Blöcke bis Halving April 2028) historisch vereinbar mit Akkumulationsboden",
-      "10Y-Rendite bei 5.02% + DXY 104.94 – doppelter Gegenwind für Risk-Assets, begrenzt kurzfristiges Upside, bestimmt aber die Einstiegsqualität: je höher die Renditen jetzt, desto größer das Rebound-Potenzial bei Zinswende"
+      "Fear & Greed Index (7/100 – Extremangst): In Risk-off-Regimes mit gleichzeitiger Pre-Halving-Phase historisch stärkster konträrer Akkumulationsindikator; Werte unter 10 markierten 2018/2022/2023 zyklische Böden innerhalb weniger Wochen",
+      "200-Tage-MA ($69,846) + Abstand zum Trend (-33%): BTC handelt 33% unter dem langfristigen Trend – historisch befinden sich solche Niveaus im untersten Dezil der Bewertung und liefern im 12-18M-Horizont positive Renditen; für DCA-Investoren ein klares Übergewichtungssignal",
+      "10Y US-Rendite (4.88%) + DXY (105.49): Diese Kombination ist der primäre Makro-Hemmschuh; historisch dreht BTC erst nachhaltig wenn Renditen-Peak erreicht oder Fed-Pivot-Erwartungen steigen – aktuell noch kein klares Kapitulationssignal vom Makro"
     ],
     "news_headlines": [
-      "Bitcoin faces a race against time to prepare for quantum threat - CNBC",
-      "Current price of Bitcoin for December 4, 2026 - Fortune",
-      "Standard Chartered halves bitcoin price targets through 2030 on AI and quantum risks - The Block",
-      "1 Top Cryptocurrency to Buy Before January 2027 - The Motley Fool",
-      "How High Could Bitcoin Go in Its Next Bull Market According to ChatGPT? - Yahoo Finance"
+      "Bitcoin trades at 33% below its long-term trend, other assets are faring worse - CoinDesk",
+      "Bitcoin Just Did Something It Hasn't Done Since 2023. History Says This Happens Next. - Yahoo Finance",
+      "Why Bitcoin price could surge to $58,000 despite extreme market fear - TradingView",
+      "Bitcoin (BTC) Price Prediction: Bitcoin loses the $47,000 handle as Standard Chartered cuts its 2026 target to $60,000 - Blockchain News",
+      "Crypto Analyst That Called Bitcoin's Drop to $40,000 a Year Early Gives His Roadmap to $160,000 - BeInCrypto"
     ],
-    "updated": "2026-12-05"
+    "updated": "2026-12-12"
   },
   "strategy_note": "Basis-Position. In jedem 4-Jahres-Zeitraum positiv. Fundament des Portfolios.",
-  "ma200": 70878.0,
-  "ma50": 69899.0,
+  "ma200": 69846.0,
+  "ma50": 65018.0,
   "above_200ma": false,
   "funding_rate": null,
   "long_short_ratio": null

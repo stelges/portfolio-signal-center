@@ -5,9 +5,9 @@
   "icon": "⬡",
   "color": "#76b900",
   "signal": "BUY",
-  "price_usd": 138.81,
+  "price_usd": 127.53,
   "price_52w_high_usd": 243.37,
-  "price_52w_low_usd": 124.5,
+  "price_52w_low_usd": 123.88,
   "pe_ratio": null,
   "revenue_growth_yoy_pct": null,
   "next_earnings": "Mai 2026",
@@ -28,33 +28,33 @@
   "ai_analysis": {
     "signal": "BUY",
     "confidence": "hoch",
-    "macro_regime": "Risk-off + Zinsdruck auf Wachstumswerte, aber strukturelle KI-Capex-Superzyklus überlagert Makro-Schwäche. Starker Dollar belastet, Fear & Greed extrem niedrig = Kapitulationssetting.",
+    "macro_regime": "Risk-off + Zinsdruck + Strukturelles KI-Capex-Superzyklus (Regime-Mismatch). Kurzfristig defensive Stimmung (Fear & Greed 7/100), aber fundamentale Nachfrage unbeeinflusst.",
     "active_indicators": [
-      "KI-Capex-Zyklus: $300B+ 2026 kombinierte Data-Center-Ausgaben konkretisieren Nachfragefundament (Regime-Kern)",
-      "Sentiment-Indikator (F&G 9/100): Extreme Angst auf Wachstumswerte schaffen Kaufgelegenheit bei Qualitätsassets",
-      "Relative Bewertung: 43% unter 52W-Hoch bei unverändertem Monopol-Status → Mean-Reversion-Setup"
+      "KI-Capex-Zyklus-Momentum (>$300B Cloud-Spending 2026 = Nvidia-Tailwind, unabhängig von Makro-Sentiment)",
+      "CUDA-Monopol + Marktstellung (Struktureller Moat; Export-Risiken begrenzen Upside, nicht Demand)",
+      "Relative Bewertung (KGV aktuell ~40–50x nach -47.6% Drawdown; historisch akzeptabel bei 25–30% YoY Data-Center-Wachstum)"
     ],
-    "summary": "Nvidia ist 43% unter dem Allzeithoch gefallen, während die strukturelle KI-Nachfrage (Blackwell-Ramp, $300B Capex-Zyklus) intakt bleibt. Fear & Greed bei 9/100 signalisiert Panikverkäufe unabhängig von Fundamentals; für einen 7-Jahres-DCA ist dies eine klassische Akkumulationszone. Export-Risiken sind bekannt und teilweise im Preis eingepreist.",
+    "summary": "NVDA ist 47% vom ATH entfernt, dabei bleiben fundamentale Capex-Zyklen intakt – der Drawdown ist eher Sentiment/Makro-Korrektur als Demand-Einbruch. Für einen 7J-DCA-Ansatz mit Stabilitäts-Anker-Rolle ist dies eine klassische Nachkauf-Gelegenheit; Export-Risiken sind preis-eingepreist.",
     "price_targets": {
-      "buy_zone": 135,
-      "buy_aggressiv": 125,
-      "take_profit_1_price": 175,
-      "take_profit_1_action": "20% Position reduzieren (Rebalancing nur, nicht Trading)",
-      "take_profit_2_price": 220,
-      "take_profit_2_action": "50% der DCA-Akkumulation in Gewinn mitnehmen",
-      "concern_below": 115
+      "buy_zone": 118,
+      "buy_aggressiv": 110,
+      "take_profit_1_price": 165,
+      "take_profit_1_action": "15–20% rebalancieren (Zielgewicht-Check)",
+      "take_profit_2_price": 210,
+      "take_profit_2_action": "50% über Kaufpreis = reduzieren falls Portfolio >15% NVDA wird",
+      "concern_below": 105
     },
-    "bull_case": "Blackwell-Ramp in H1 2026 bestätigt, $300B Capex-Zyklus bis 2027 bietet 3+ Jahre strukturelles Wachstum. CUDA-Monopol macht AMD/Intel-Konkurrenz langfristig irrelevant – KGV 50-60x gerechtfertigt bei 30%+ YoY-Wachstum.",
-    "bear_case": "China-Export-Verbot kostet $2.4B Revenue; Zinsen bei 5.0% ersticken höhere Multiple. Wenn Capex-Zyklus überraschend enttäuscht oder Regulierung verschärft sich, fällt NVDA unter $110 – technische Kapitulation möglich.",
-    "signal_changer": "1) Guidance-Miss in Q1 2026 Earnings (Mai) bei Blackwell Shipments → HOLD/SELL. 2) Weitere China-Sanktionen senken strukturelle TAM um >15% → Rerating. 3) S&P 500 unter $6800 im Risk-off-Szenario → temporär zu CASH, trotz Fundamentals.",
+    "bull_case": "Blackwell-Ramp in 2026 korrespondiert mit Peak-Capex-Cycle der Cloud-Giants; CUDA bleibt unersetzlich. DCA in $110–130-Zone bedeutet 2–3 Jahre Positionen zu 25–30% unter aktuellem Kurs – massiver Edge für Langfrist-Investor.",
+    "bear_case": "China-Export-Beschränkungen könnten $5–15B Revenue (8–12% des Marktes) umladen; AMD/Intel machen langsam Fortschritt. Wenn 10Y-Rendite >5.5% bleibt, könnten Growth-Bewertungen weiter erodieren → neuer Test der 52W-Lows.",
+    "signal_changer": "Fallend: Blackwell-Nachfragewarnung (Mai 2026 Earnings) oder China-Embargo-Eskalation (-15% Revenue-Leitlinie). Steigend: Bestätigung, dass 2026 Capex +40% YoY bleibt; oder 10Y-Rendite fällt unter 4.5% → Risk-on-Pivot.",
     "news_headlines": [
       "Nvidia Export Curbs Could Shift AI Demand Toward These Data Center Stocks - Yahoo Finance",
-      "NVIDIA (NasdaqGS:NVDA) Stock Forecast & Analyst Predictions - Simply Wall St",
+      "Key facts: NVIDIA revenue surges; shares fall; rating on negative watch - TradingView",
+      "U.S. Export Controls Create a $70 Billion Opening for Nvidia’s Chinese Competitors - 24/7 Wall St.",
       "Nasdaq-100® Inside the Index: Nvidia (NVDA) - Nasdaq",
-      "Nvidia Says Some Foreign AI Cloud Firms Must Prove Where Its Chips Are - Stock Titan",
-      "Nvidia Halts H200 Shipments to China; U.S. Crackdown Leaves $2.4 Billion China Revenue Gap - BigGo Finance"
+      "NVDA stock: how will new US chip-export rules affect Nvidia's revenue and growth? - Invezz"
     ],
-    "updated": "2026-12-05"
+    "updated": "2026-12-12"
   },
   "quarterly_review": {
     "last_quarter": "Q4 FY2026",
@@ -64,5 +64,5 @@
     "guidance_note": null
   },
   "strategy_note": "Stabilitätsanker. KI-Infrastruktur ist unvermeidlich – NVDA ist der einzige Profiteur ohne echte Konkurrenz.",
-  "dist_from_52w_high_pct": -43.0
+  "dist_from_52w_high_pct": -47.6
 }

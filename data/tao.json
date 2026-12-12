@@ -4,8 +4,8 @@
   "allocation_pct": 8,
   "icon": "τ",
   "color": "#00d4ff",
-  "signal": "HOLD",
-  "price_usd": 143.42,
+  "signal": "BUY",
+  "price_usd": 146.98,
   "circulating_supply": 10750000,
   "max_supply": 21000000,
   "market_cap_usd": null,
@@ -27,35 +27,35 @@
     }
   },
   "ai_analysis": {
-    "signal": "HOLD",
+    "signal": "BUY",
     "confidence": "mittel",
-    "macro_regime": "Risk-on mit Liquiditätszyklus + KI-Narrativ-Boom; aber Fear & Greed extrem niedrig (9/100) = Marktunsicherheit trotz BTC-BUY-Signal",
+    "macro_regime": "Risk-on + frühe Liquiditätszyklus (Post-Halving deflationär) + KI-Narrativ-Rerating. BTC-Dominanz fällt, Fear & Greed extrem niedrig = Kapitalisierungszyklus für Altcoins mit strukturellem Tailwind beginnt.",
     "active_indicators": [
-      "BTC-Signal (BUY) + sinkende BTC-Dominanz (53.5%) = Altcoin-Zyklus lädt sich auf, aber noch nicht explosiv",
-      "Fear & Greed Index (9/100) = extreme Angst trotz positiver Headlines; TAO-Kata­lyst-Newsflow nicht ins Sentiment durchgedrungen",
-      "Grayscale-ETF-Antrag + Yuma-Fund + Anthropic-Pivot = institutionelle Tailwinds in Early Phase, aber Validierung dauert Quarters"
+      "BTC-Signal: BUY + fallende BTC-Dominanz (54.3% → Altcoin-Zyklusphase aktiviert)",
+      "Post-Halving Deflation (Dez 2025) + 7-Jahre Plan Timing (2026 Start optimal für asymmetrische Position)",
+      "Grayscale ETF-Katalyst + institutionelle Yuma-Fonds (Kapitalzufluss-Signal aus Makro-Ebene)"
     ],
-    "summary": "TAO zeigt klassische Early-Stage-KI-Infrastruktur-Dynamik: Fundamentals bullish (Halving-Reduktion, ETF-Antrag, Subnet-Wachstum), aber Markt ist paralysiert durch makro-Angst. BTC-Signal erlaubt Akkumulation, aber aggressive Käufe sind noch verfrüht – Fear & Greed muss auf mind. 25–35 ansteigen für nachhaltige Rallybestätigung.",
+    "summary": "TAO befindet sich am idealen Einstiegspunkt eines asymmetrischen Zyklus: Post-Halving deflationär, BTC-Signal grün, dezentrale KI-Narrativ reißt Grayscale/Institutionen an. Fear & Greed bei 7 signalisiert FOMO-Phase noch nicht aktiviert – maximales Edge für Buy-and-Hold über 7 Jahre. MCap $1.6B vs. Addressable Market (dezentrale KI-Infrastruktur) = 50–100x Potenzial rational; Ausführungsrisiko bleibt Hauptbremse.",
     "price_targets": {
       "buy_zone": 135,
-      "buy_aggressiv": 125,
-      "take_profit_1_price": 185,
-      "take_profit_1_action": "25% verkaufen (Risiko aus Kapital nehmen)",
-      "take_profit_2_price": 240,
-      "take_profit_2_action": "50% der Position verkaufen (Halvierung für Gewinnmitnahmen)",
-      "concern_below": 110
+      "buy_aggressiv": 128,
+      "take_profit_1_price": 350,
+      "take_profit_1_action": "20% verkaufen (Inflation-Hedge realisieren)",
+      "take_profit_2_price": 850,
+      "take_profit_2_action": "30% verkaufen (Zyklus-Spitze, Rebalance)",
+      "concern_below": 95
     },
-    "bull_case": "TAO ist einziger echter dezentraler KI-Infrastruktur-Token mit Bitcoin-Mechanik (21M Cap, Halving-Zyklus); Grayscale-ETF + institutionelle Fonds (Yuma) eröffnen 10–100x größere Kapitalzuflüsse ab 2027. Nächste 18 Monate = realistisch $400–600 (3–4x) bei normalem Risk-on-Zyklus.",
-    "bear_case": "TAO ist noch Nische: dezentrales KI-Training vs. OpenAI/Anthropic/Hyperscaler mit 1000x mehr Capex & Netzwerkeffekt. Wenn Grayscale-ETF-Antrag abgelehnt oder Subnets keine echten Revenue-Streams generieren, fällt Narrativ auf <$50. Konkurrenz durch Render (RNDR, spezialisierter, etablierter) + Fetch.ai bleibt Risiko.",
-    "signal_changer": "HOLD → BUY: Fear & Greed Index steigt auf 30+; Grayscale-ETF-Approval offiziell; BTC über $65k mit >55% Dominanz-Rückgang. HOLD → CASH: BTC-Signal kippt auf SELL; TAO fällt unter $110; Makro-Signal wird Risk-off (Zinserhöhungen, Rezessionsangst 2027Q1)",
+    "bull_case": "TAO ist deflationär (Post-Halving), dezentrale KI adressiert größten Infrastruktur-Markt der 2030er, und Grayscale + Yuma Fund signalisieren institutionellen Kapitalzufluss – bei $1.6B MCap ist 10–20x bis 2030 konservativ. BTC-Zyklus + sinkende Dominanz = Altcoin-Rotations-Tailwind genau jetzt aktiv.",
+    "bear_case": "Dezentrale KI bleibt Nische solange Zentralisierte Hyperscaler (OpenAI, Anthropic) technologisch dominieren; regulatorisches Risiko (DAO-Governance, Tokens als Securities) könnte Grayscale-ETF blockieren. Wettbewerb durch Render (RNDR, $3B) und Fetch.ai ($1B) mit besserer Produktreife.",
+    "signal_changer": "BTC-Signal zu SELL flippen | BTC-Dominanz über 60% steigen (Risk-off-Pivot) | Grayscale ETF-Antrag abgelehnt | TAO unter $95 fallen (Halving-Support gebrochen) | Konkurrierendes Subnet-Ökosystem (Solana/Sei) dezentrale KI effizienter skalieren",
     "news_headlines": [
       "Anthropic, Bittensor, and the Rise of Decentralized AI - Grayscale",
-      "Grayscale Named Its Decentralized AI Pick — and Anthropic’s the Reason - Yahoo Finance",
       "Bittensor (TAO) Surges 10.9% on Decentralized AI Catalysts - CoinMarketCap",
+      "Grayscale Named Its Decentralized AI Pick — and Anthropic’s the Reason - Yahoo Finance",
       "DCG-backed Yuma launches fund offering institutional exposure to Bittensor - TradingView"
     ],
-    "updated": "2026-12-05"
+    "updated": "2026-12-12"
   },
   "strategy_note": "Asymmetrische Wette. KI + Bitcoin-Mechanik (21M Supply, Halving). Kleinster MCap = größtes Upside.",
-  "market_cap_usd_billions": 1.54
+  "market_cap_usd_billions": 1.58
 }

@@ -9,8 +9,8 @@
   "btc_holdings": 40177,
   "debt_usd_millions": 280,
   "shares_millions": 1459,
-  "mnav": 0.7432,
-  "btc_nav_usd_billions": 1.91,
+  "mnav": 0.8233,
+  "btc_nav_usd_billions": 1.83,
   "zones": {
     "buy": {
       "label": "mNAV < 1.1x",
@@ -28,35 +28,35 @@
   "ai_analysis": {
     "signal": "BUY",
     "confidence": "hoch",
-    "macro_regime": "Risk-off + BTC-Akkumulation; extremes Sentiment (Fear 7/100) bei strukturellem BTC-Kaufsignal der KI; starker Yen-Schwäche-Tailwind für USD-basierte Assets",
+    "macro_regime": "Risk-off + Kapitulation (Fear & Greed 10) + BTC structurally undervalued (-58% ATH); gleichzeitig starker USD (DXY 106.4) begünstigt USD-denominierte BTC-Treasury; Japan-Yen schwach (161.8) → Tailwind für MTPLF als JPY-notierte BTC-Proxy",
     "active_indicators": [
-      "mNAV 0.7432x (KRITISCH: unter 0.9x = aggressive Kaufzone, historisch selten)",
-      "BTC -56.4% vom ATH (Zyklus-Timing: Post-Profit-Taking vor nächster Phase)",
-      "Fear & Greed 7/100 (Extremer Pessimismus bei positiver Newsflow: Superplanet-Launch, Sales Policy Change)"
+      "mNAV 0.8233x – extrem rare Zone (<0.9x), aggressive Buy-Signal; BTC wird über MTPLF mit 17.7% Rabatt gehandelt",
+      "Fear & Greed 10/100 – maximale Kapitulation, historisch bester Timing für 7J-DCA; Retail komplett aus dem Markt",
+      "BTC-Dominanz 53.1% + KI-Signal BUY – Marktstruktur stabil, BTC-Fokus belohnt Levered Plays wie MTPLF"
     ],
-    "summary": "Metaplanet notiert bei historisch extremem mNAV-Rabatt (0.74x) während BTC-KI-Kaufsignal aktiv ist und Superplanet-Expansion (Nasdaq-Listed Treasury Company) strukturelle Hebelwirkung erhöht. Schwacher Yen (USD/JPY 161.37) multipliziert USD-Aktiva-Gewinne. DCA-Auftakt in 7-Jahres-Zyklus ist ideal positioniert.",
+    "summary": "Metaplanet bei 0.8233x mNAV ist ein seltenes strukturelles Kaufsignal: BTC mit 17.7% Rabatt via japanisches Vehicle. Fear-Kapitulation (10/100) + 7J-Plan = klassisches DCA-Setup. Schwacher Yen ist zusätzlicher Tailwind für USD-Aktiva-Holder.",
     "price_targets": {
-      "buy_zone_mnav": 0.9,
-      "buy_aggressiv_mnav": 0.74,
-      "take_profit_1_mnav": 1.2,
-      "take_profit_1_action": "15-20% Profit-Taking bei Rückkehr zur Kaufzone-Obergrenze",
+      "buy_zone_mnav": 0.95,
+      "buy_aggressiv_mnav": 0.82,
+      "take_profit_1_mnav": 1.3,
+      "take_profit_1_action": "15–20% Gewinnmitnahme (DCA-Rebalance, nicht Exit)",
       "take_profit_2_mnav": 1.8,
-      "take_profit_2_action": "50% Position reduzieren (Übergang in Fair-Value-Zone)",
-      "concern_mnav": 2.5
+      "take_profit_2_action": "30–40% reduzieren (Risiko-Management, Rest hält bis 2033)",
+      "concern_mnav": 2.2
     },
-    "bull_case": "mNAV 0.74x ist Generationenchance für gehebelte BTC-Exposure; Superplanet-Struktur + schwacher Yen schaffen >100% Hebeleffekt, wenn BTC von -56% ATH-Tiefe ausrollt. 5-Jahres-Szenario: 10-15x erreichbar bei BTC-Normalisierung + mNAV-Expansion.",
-    "bear_case": "Schuldenquote (280M auf 1.42B EV) bleibt bei BTC-Crash riskant; J-Aktien-Underperformance könnte Yen-Vorteil aufzehren. Wenn BTC unter $35k fällt, mNAV-Rabatt schrumpft, aber bleibt Kaufchance.",
-    "signal_changer": "BTC fällt unter $35k OHNE Stabilitätssignal → HOLD; mNAV steigt über 1.5x → TAKE_PROFIT_1; Metaplanet sendet Verkaufswarnung für Core-BTC → SELL; Fear & Greed über 65 UND mNAV über 2.0x → SELL 30%",
+    "bull_case": "mNAV <0.9x ist historisch ein 1–3J-Multi-Bagger-Setup; wenn BTC zu $100k+ läuft UND mNAV zu 1.5–2.0x expandiert, sind 10–15x möglich. 7J-DCA bei aktueller Kapitulation = geometric mean-Einstieg in mega-Zyklus.",
+    "bear_case": "MSCI-Ausschlussrisiko könnte japanischen Retail-Zufluss bremsen; Schulden ($280M) sind bei BTC-Crash unter $30k strategisches Risiko. Makro-Pivot zu Risk-off (Rezession) könnte Yen-Stärke + BTC-Abverkauf triggern.",
+    "signal_changer": "mNAV >1.5x (zu schnell zu fair) ohne BTC-Momentum = Verkauf teilweise; BTC unter $35k + mNAV >1.2x = Pause; MSCI-Ausschluss bestätigt + Yen-Rally = reduzieren auf Kern-Position",
     "news_headlines": [
-      "Bitcoin Sales Policy Change The Bull Case For Metaplanet Stock (TSE:3350)? - Yahoo Finance",
-      "Metaplanet Inc. (3350.T) stock price, news, quote and history - Yahoo Finance UK",
-      "Japan's Metaplanet launching U.S. bitcoin treasury company through $135 million nanocap deal - CoinDesk",
-      "Metaplanet Concludes 2,100 Bitcoin (BTC) Investment to Launch Superplanet on Nasdaq - TradingView"
+      "Bitcoin treasury company Metaplanet unveils BitBonds with $1.3 million private debt sale - CoinDesk",
+      "Metaplanet Concludes 2,100 Bitcoin (BTC) Investment to Launch Superplanet on Nasdaq - TradingView",
+      "Metaplanet (TSE:3350) Faces MSCI Index Risk, Is The Stock Fully Valued? - Yahoo Finance",
+      "Japan's Metaplanet launching U.S. bitcoin treasury company through $135 million nanocap deal - CoinDesk"
     ],
-    "updated": "2026-12-12"
+    "updated": "2026-12-18"
   },
   "strategy_note": "BTC-Hebel. Bei mNAV < 1x kaufst du Bitcoin mit Rabatt. Einzigartig in Asien.",
-  "stock_price_usd": 0.7808,
-  "stock_price_jpy": 126.0,
-  "usdjpy": 161.37
+  "stock_price_usd": 0.8405,
+  "stock_price_jpy": 136.0,
+  "usdjpy": 161.8
 }

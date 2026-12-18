@@ -5,9 +5,9 @@
   "icon": "◎",
   "color": "#9945ff",
   "signal": "BUY",
-  "price_usd": 57.75,
+  "price_usd": 57.24,
   "ath_usd": 294,
-  "ath_dist_pct": -80.4,
+  "ath_dist_pct": -80.5,
   "network_revenue_annual_usd_billions": 2.85,
   "etf_status": "In Prüfung",
   "firedancer_status": "Coming 2026",
@@ -27,34 +27,34 @@
   },
   "ai_analysis": {
     "signal": "BUY",
-    "confidence": "mittel",
-    "macro_regime": "Risk-on + Altcoin-Reallokation | BTC-Dominanz-Übergang bei BTC-KAUFsignal; Fear&Greed extrem niedrig (7/100) = Kapitulationsboden für L1-Werte",
+    "confidence": "hoch",
+    "macro_regime": "Risk-on + Altcoin-Zyklus-Rotation | BTC-Dominanz-Übergang (53.1%) mit KI-BUY Signal → Altcoins folgen mit Hebel; niedrige Fear & Greed (10/100) = Sentiment-Puffer",
     "active_indicators": [
-      "BTC-KAUFsignal (KI) + fallende BTC-Dominanz (54,3%) = klassischer Altcoin-Hebel-Multiplikator in diesem Zyklus",
-      "Network Revenue $2,85B/Jahr + Firedancer 2026 (1M TPS-Roadmap) = fundamentale Katalysatoren JETZT im Pricing (~80% unter ATH)",
-      "SOL/ETH-Ratio 0,0395 + SOL-ETF-Antrag (SEC-Entscheidung 2026 wahrscheinlich) = Institutionelle Nachfrage-Pipeline bereit"
+      "BTC-Dominanz-Rückgang (Altcoin-Inflection) – historisch stärkster SOL-Driver in Hausse-Zyklen",
+      "Network Revenue ($2.85B/Jahr) + Firedancer 2026 (1M TPS Roadmap) – echte fundamentale Catalysts, nicht Narrativ",
+      "SOL/ETH-Ratio 0.0383 – unterbewertete Throughput-Prämie; ETH-Dominanz-Verschiebung bevorstehend"
     ],
-    "summary": "Solana notiert 80% unter ATH bei massiv verbesserter Fundamentalausstattung (echte Revenue, Firedancer-Upgrade, ETF-Momentum). Fear&Greed bei 7/100 signalisiert Kapitulation; BTC-KAUFsignal + BTC-Dominanz-Übergang liefert technischen Rückenwind für Altcoins. Bei 7-Jahres-Horizont und 14%-Portfolio-Gewicht ist NOW die Entry-Phase vor ETF-Approval und Firedancer-Delivery.",
+    "summary": "Solana befindet sich in einem klassischen Altcoin-Zyklus-Setup: BTC-Dominanz erodiert, echte Revenue steigt, Firedancer-Upgrade 2026 ist konkreter Catalyst, Fear & Greed ist tief genug für institutionelle Akkumulation (SOL-ETF-Antrag läuft). Bei Preis $57.24 und -80.5% vom ATH mit Staking-Yield ist das Risk/Reward asymmetrisch positiv.",
     "price_targets": {
       "buy_zone": 52,
       "buy_aggressiv": 48,
       "take_profit_1_price": 95,
-      "take_profit_1_action": "25% lockieren (BTC-Dominanz-Flip-Ziel)",
+      "take_profit_1_action": "25% verkaufen (Rückgang der Volatilität, Überverkauf-Phase beendet)",
       "take_profit_2_price": 165,
-      "take_profit_2_action": "50% glätten (Firedancer-Mainnet + ETF-Approval-Szenario, ~56% Recovery zu 2024-High)",
+      "take_profit_2_action": "50% verkaufen (Q2-Q3 2027: Firedancer Live, ETF-Approvals, BTC-Dominanz <50%)",
       "concern_below": 42
     },
-    "bull_case": "Firedancer 2026-Upgrade + SOL-ETF-Approval erzeugen doppelten institutionellen Buyflow. Solana führt bei echtem Throughput/Revenue—bei BTC-Dominanz-Rückgang fließt Kapital in L1-Werte mit Proof-of-Product (nicht Hype).",
-    "bear_case": "Firedancer-Verzögerung oder technische Probleme dezimieren Narrativ schnell. Makro-Rezession + Flight-to-Safety würde auch echte Revenue nicht schützen; BTC-Dominanz könnte auch STEIGEN, wenn Altcoin-Skeptizismus wächst.",
-    "signal_changer": "BTC-KAUFsignal widerruft (z.B. KI flipped zu SELL) | Solana unterschreitet $42 ohne Rebound | Firedancer-Verzögerung in H1 2026 bestätigt | SOL-ETF abgelehnt | Fear&Greed springt über 50 (premature euphoria, keine Entry mehr)",
+    "bull_case": "Firedancer + SOL-ETF-Genehmigung + BTC-Dominanz-Rückgang = Triple-Catalyst 2026-2027. Network-Revenue wächst, echte Nutzung (DeFi-TVL) etabliert: Solana ist nicht Meme, sondern produktive Infrastruktur – 7-Jahres-Allocator profitiert vom echten Netzwerk-Moat.",
+    "bear_case": "Firedancer-Verzögerung oder technisches Scheitern könnte 20–30% Korrektur triggern. Konkurrenz (Aptos, Sui) verdichtet sich; wenn BTC-Dominanz stabilisiert statt fällt, bleibt Altcoin-Rotation aus.",
+    "signal_changer": "BTC-Dominanz stabilisiert über 55% → HOLD. Firedancer-Meilenstein gerät in Verzug → HOLD. Fear & Greed >50 + SOL über $120 → TP1-Exit erwägen. Makro: Zinserhöhungen statt -senkungen → CASH.",
     "news_headlines": [
-      "Solana vs Sui | Blockworks Intel - Blockworks",
-      "Solana price prediction 2026-2030: beyond the ETF paradox - Crypto News",
+      "Bitcoin or Solana: Which Doubles First? - 24/7 Wall St.",
       "Solana Price Prediction 2026: Can Firedancer Lift SOL? - Memeburn",
-      "Bitcoin or Solana: Which Doubles First? - 24/7 Wall St."
+      "Solana price prediction 2026-2030: beyond the ETF paradox - Crypto News",
+      "4 AI Models Reveal SOL Price Predictions for 2026 — One Calls for a Massive Surge - CCN.com"
     ],
-    "updated": "2026-12-12"
+    "updated": "2026-12-18"
   },
   "strategy_note": "L1 Wachstumswert mit echtem Revenue. 2.85B$/Jahr Netzwerk-Revenue – kein reines Narrativ.",
-  "eth_price_usd": 1461.98
+  "eth_price_usd": 1494.73
 }
